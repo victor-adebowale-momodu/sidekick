@@ -2,7 +2,8 @@
     "manifest_version": 3,
     "name": "SideKick",
     "version": "1.0",
-    "description": "Shows how to display the same side panel on every site using the Side Panel API.",
+    "description": "",
+    "permissions": ["sidePanel", "declarativeNetRequest"],
     "icons": {
         "16": "images/icon-16.png",
         "48": "images/icon-48.png",
@@ -16,6 +17,5 @@
     },
     "side_panel": {
         "default_path": "sidepanel.html"
-    },
-    "permissions": ["sidePanel"]
+    }
 }
